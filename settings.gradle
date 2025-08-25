@@ -1,0 +1,5 @@
+rootProject.name = 'gofighters-multi-module'
+
+include 'gofightersapp'
+include 'api-gateway'
+include 'service-client'

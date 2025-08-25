@@ -1,0 +1,15 @@
+server:
+  port: 4000
+
+spring:
+  cloud:
+    gateway:
+      routes:
+        - id: client-portal
+          uri: http://localhost:8090/
+          predicates:
+            - Path=/portal/**
+          filters:
+            - RequestFilter
+          metadata:
+            redirectURI: http://localhost:8090
